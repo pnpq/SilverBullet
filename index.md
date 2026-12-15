@@ -1,4 +1,10 @@
-Welcome to your personal space. This page serves purely as a starting point. Feel free to replace it completely or adjust it to your needs. This space is yours.
+Engineering
+
+A collection of engineering knowledge, technical notes, and practical experiments.
+
+这里记录技术概念、工程实践、问题排查，以及在真实项目中的经验总结。
+
+---
 
 # Recent quick notes
 ${widgets.commandButton("Create quick note", "Quick Note")}
@@ -8,6 +14,8 @@ ${query[[
   order by p.lastModified desc
   limit 10 select templates.fullPageItem(p)
 ]]}
+
+---
 
 # Recent journal entries
 ${widgets.commandButton("Today's entry", "Journal: Today")}
@@ -19,6 +27,8 @@ ${query[[
   select templates.pageItem(j)
 ]]}
 
+---
+
 # Recent incomplete tasks
 ${query[[
   from t = index.tasks()
@@ -27,6 +37,8 @@ ${query[[
   desc limit 10
   select templates.taskItem(t)
 ]]}
+
+---
 
 # Recently modified pages
 ${query[[
