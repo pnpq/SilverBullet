@@ -14,3 +14,4 @@ print("Hello, world.")
 ```
 * [x] task
 
+next session:[[SilverBullet tutorial part 2]]
