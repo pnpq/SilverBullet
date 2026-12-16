@@ -2,34 +2,42 @@
 
 A map of technologies, tools, and concepts across the DevOps ecosystem.
 
+---
+
 # **01\. Operating Systems & Infrastructure**
 操作系统与基础设施
 
 Linux · Debian · Ubuntu · Rocky Linux · openSUSE · Windows Server · Proxmox VE · VMware · KVM
 
+---
 
 # **02\. Networking & Security**
 网络与安全
 
 TCP/IP · DNS · HTTP/HTTPS · TLS · Nginx · HAProxy · WireGuard · Tailscale · VPN · Firewall · Zero Trust
 
+---
 
 # **03\. Containers & Orchestration**
 容器与编排
 
 Docker · Podman · containerd · Kubernetes · Talos Linux · K3s · Helm · Kustomize
 
+---
+
 # **04\. Infrastructure as Code**
 基础设施即代码
 
 Terraform · OpenTofu · Ansible · Packer · Pulumi · Cloud-init · Crossplane
 
-
+---
 
 # **05\. CI/CD & Automation**
 持续集成、持续交付与自动化
 
 Git · GitHub Actions · GitLab CI/CD · Jenkins · Tekton · Make · Bash · Python
+
+---
 
 # **06\. GitOps & Configuration Management**
 声明式交付与配置管理
