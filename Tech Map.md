@@ -7,7 +7,7 @@ A map of technologies, tools, and concepts across the DevOps ecosystem.
 # **01\. Operating Systems & Infrastructure**
 操作系统与基础设施
 
-Linux · Debian · Ubuntu · Rocky Linux · openSUSE · Windows Server · Proxmox VE · VMware · KVM
+[[Linux]] · Debian · Ubuntu · Rocky Linux · openSUSE · Windows Server · Proxmox VE · VMware · KVM
 
 ---
 
