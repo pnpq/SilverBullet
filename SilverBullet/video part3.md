@@ -2,7 +2,7 @@
 - folders
 - tagging
   - page
-  - items
-  - tasks
+  - items #info #person
+  - [ ] tasks #todo
   - data
 - documents
