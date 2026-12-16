@@ -8,3 +8,8 @@ tags: tutorial
   *  item 1
   *  item 2
   *  item 3
+*  slash commands
+```python
+print("Hello, world.")
+```
+* [x] task
