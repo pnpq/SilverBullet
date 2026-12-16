@@ -21,7 +21,7 @@ TCP/IP · DNS · HTTP/HTTPS · TLS · Nginx · HAProxy · WireGuard · Tailscale
 # **03\. Containers & Orchestration**
 容器与编排
 
-Docker · Podman · containerd · Kubernetes · Talos Linux · K3s · Helm · Kustomize
+Docker · Podman · containerd · [[Kubernetes]] · Talos Linux · K3s · Helm · Kustomize
 
 ---
 
