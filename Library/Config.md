@@ -42,5 +42,6 @@ actionButton.define {
   run = function()
     editor.navigate("Activity")
   end,
+  priority = 2.9,
 }
 ```
