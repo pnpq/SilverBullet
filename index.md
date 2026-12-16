@@ -14,6 +14,11 @@ Engineering Notes is a personal technical knowledge base.
 
 # Acadamic
 
-[[csapp]]
-[[cs144]]
-[[]]
+[[CSAPP]]
+[[CS144]]
+[[MIT 6.1810]]
+
+---
+
+# Books
+
