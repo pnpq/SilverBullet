@@ -1,3 +1,5 @@
 ---
-tags: tutorial youtube nana
+tags: 
+- tutorial
+youtube nana
 ---
