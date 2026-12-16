@@ -34,3 +34,13 @@ tag.define {
 config.set({"tags", "journal", "pageDecoration", "icon"}, "pen-tool")
 config.set({"tags", "journal", "icon"}, "pen-tool")
 ```
+
+```lua
+actionButton.define {
+  icon = "layout-dashboard",
+  description = "Open Activity Dashboard",
+  run = function()
+    editor.navigate("Activity")
+  end,
+}
+```
