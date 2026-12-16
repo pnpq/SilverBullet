@@ -22,4 +22,5 @@ Engineering Notes is a personal technical knowledge base.
 
 # Books
 
-[[Linux/]]
+[[Linux/Linux命令行大全]]
+[[Linux/精通Linux]]
