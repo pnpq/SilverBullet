@@ -35,7 +35,7 @@ config.set({"tags", "journal", "pageDecoration", "icon"}, "pen-tool")
 config.set({"tags", "journal", "icon"}, "pen-tool")
 ```
 
-```lua
+```space-lua
 actionButton.define {
   icon = "layout-dashboard",
   description = "Open Activity Dashboard",
