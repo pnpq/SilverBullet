@@ -45,3 +45,14 @@ actionButton.define {
   priority = 2.9,
 }
 ```
+
+```space-lua
+actionButton.define {
+  icon = "network",
+  description = "Open Tech Map",
+  run = function()
+    editor.navigate("Tech Map")
+  end,
+  priority = 2.95,
+}
+```
