@@ -17,7 +17,9 @@ Engineering Notes is a personal technical knowledge base.
 [[CSAPP]]
 [[CS144]]
 [[MIT 6`1810]]
-
+[[CS61A]]
+[[CS61B]]
+[[CS61C]]
 
 
 ---
