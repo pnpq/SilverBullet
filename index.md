@@ -34,7 +34,7 @@ Engineering Notes is a personal technical knowledge base.
 
 [[Vitepress by k8s]]
 
-[[]]
+[[Docusaurus by k8s]]
 
 [[Wiki`js by k8s]]
 
