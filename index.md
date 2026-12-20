@@ -32,6 +32,10 @@ Engineering Notes is a personal technical knowledge base.
 
 # Projects
 
+[[Vitepress by k8s]]
+
+[[]]
+
 [[Wiki`js by k8s]]
 
 [[Outline by k8s]]
