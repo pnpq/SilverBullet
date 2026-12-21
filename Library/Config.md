@@ -18,6 +18,7 @@ The block below is maintained by the ${widgets.commandButton("Configuration", "C
 -- managed-by: configuration-manager
 -- boot: true
 config.set("workbench.pinnedTags", {"page", "task", "journal"})
+command.update { name = "Editor: Toggle Markdown Syntax Rendering", key = "Mod-Shift-m", mac = "" }
 ```
 
 ```space-lua
