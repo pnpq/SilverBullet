@@ -16,7 +16,7 @@ Engineering Notes is a personal technical knowledge base.
 
 [[CSAPP]]
 [[CS144]]
-[[MIT 6`1810]]
+[[MIT 6_1810]]
 [[CS61A]]
 [[CS61B]]
 [[CS61C]]
@@ -36,6 +36,6 @@ Engineering Notes is a personal technical knowledge base.
 
 [[Docusaurus by k8s]]
 
-[[Wiki`js by k8s]]
+[[Wiki_js by k8s]]
 
 [[Outline by k8s]]
