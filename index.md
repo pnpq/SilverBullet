@@ -32,6 +32,8 @@ Engineering Notes is a personal technical knowledge base.
 
 # Projects
 
+[[Gitlab by k8s]]
+
 [[Vitepress by k8s]]
 
 [[Docusaurus by k8s]]
@@ -39,3 +41,4 @@ Engineering Notes is a personal technical knowledge base.
 [[Wiki_js by k8s]]
 
 [[Outline by k8s]]
+
