@@ -13,6 +13,8 @@ Kubernetes 对象是 Kubernetes 系统中的持久性实体。 Kubernetes 使用
 
 Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建该对象， Kubernetes 系统将不断工作以确保该对象存在。通过创建对象，本质是告知 Kubernetes 系统，集群工作负载状态看起来应是什么样子的， 这就是**期望状态（Desired State）**。
 
+### 对象规约（Spec）与状态（Status）
 
+几乎每个 Kubernets 对象都包含对象 spec（规约） 和对象 status（状态），它们负责管理对象的配置。
 
 
