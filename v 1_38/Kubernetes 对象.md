@@ -17,4 +17,6 @@ Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建�
 
 几乎每个 Kubernets 对象都包含对象 spec（规约） 和对象 status（状态），它们负责管理对象的配置。
 
+### 描述 Kubernetes 对象
+
 
