@@ -1,5 +1,9 @@
 # Kubernetes 对象
 
+了解 Kubernetes 对象模型以及如何使用这些对象。
+
+## 理解 Kubernetes 对象
+
 Kubernetes 对象是 Kubernetes 系统中的持久性实体。 Kubernetes 使用对象表示集群状态。
 它们描述如下信息：
 
