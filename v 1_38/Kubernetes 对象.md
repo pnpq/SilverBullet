@@ -7,6 +7,8 @@ Kubernetes 对象是 Kubernetes 系统中的持久性实体。 Kubernetes 使用
   - 可以被应用使用的资源
   - 关于应用运行时行为的策略，比如重启策略、升级策略以及容错策略
 
-Kubernetes 对象是一种“意向表达（Record of Intent）。
+Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建该对象， Kubernetes 系统将不断工作以确保该对象存在。通过创建对象，本质是告知 Kubernetes 系统，集群工作负载状态看起来应是什么样子的， 这就是**期望状态（Desired State）**。
+
+
 
 
