@@ -23,5 +23,14 @@ Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建�
 
 ### 必须字段
 
+需要配置如下字段：
+
+  - `apiVersion` - 创建该对象所使用的 Kubernetes API 的版本
+  - `kind` - 想要创建的对象的类别
+  - `metadata` - 帮助唯一标识对象的一些数据，包括一个 `name` 字符串、`UID` 和可选的 `namespace`
+  - `spec` - 你所期望的该对象的状态
+
+## 服务器字段验证
+
 
 
