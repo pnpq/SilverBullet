@@ -30,6 +30,24 @@ Kubernetes 集群由控制平面和一个或多个工作节点组成。
 
 ### Node 组件
 
+在每个节点上运行，维护运行的 Pod 并提供 Kubernetes 运行时环境：
+
+[kubelet](https://kubernetes.io/zh-cn/docs/concepts/architecture/#kubelet)
+
+确保 Pod 及其容器正常运行。
+
+[kube-proxy](https://kubernetes.io/zh-cn/docs/concepts/architecture/#kube-proxy)（可选）
+
+维护节点上的网络规则以实现 Service 的功能。
+
+[容器运行时（Container runtime）](https://kubernetes.io/zh-cn/docs/concepts/architecture/#container-runtime)
+
+负责运行容器的软件，阅读[容器运行时](https://kubernetes.io/zh-cn/docs/setup/production-environment/container-runtimes/)以了解更多信息。
+
 ## 插件（Addons）
 
+
+
 ## 架构灵活性
+
+Kubernetes 允许灵活地部署和管理这些组件。此架构可以适应各种需求，从小型开发环境到大规模生产部署。
