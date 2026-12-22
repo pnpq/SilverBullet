@@ -46,7 +46,23 @@ Kubernetes 集群由控制平面和一个或多个工作节点组成。
 
 ## 插件（Addons）
 
+插件扩展了 Kubernetes 的功能。一些重要的例子包括：
 
+[DNS](https://kubernetes.io/zh-cn/docs/concepts/architecture/#dns)
+
+集群范围内的 DNS 解析。
+
+[Web 界面](https://kubernetes.io/zh-cn/docs/concepts/architecture/#web-ui-dashboard)（Dashboard）
+
+通过 Web 界面进行集群管理。
+
+[容器资源监控](https://kubernetes.io/zh-cn/docs/concepts/architecture/#container-resource-monitoring)
+
+用于收集和存储容器指标。
+
+[集群层面日志](https://kubernetes.io/zh-cn/docs/concepts/architecture/#cluster-level-logging)
+
+用于将容器日志保存到中央日志存储。
 
 ## 架构灵活性
 
