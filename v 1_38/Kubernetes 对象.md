@@ -32,5 +32,5 @@ Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建�
 
 ## 服务器字段验证
 
-
+从 Kubernetes v1.25 开始，API 服务器提供了服务器端[字段验证](https://kubernetes.io/zh-cn/docs/reference/using-api/api-concepts/#field-validation)， 可以检测对象中未被识别或重复的字段。它在服务器端提供了 `kubectl --validate` 的所有功能。
 
