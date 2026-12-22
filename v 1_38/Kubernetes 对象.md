@@ -19,4 +19,6 @@ Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建�
 
 ### 描述 Kubernetes 对象
 
+### 必须字段
+
 
