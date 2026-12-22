@@ -19,6 +19,9 @@ Kubernetes 对象是一种“意向表达（Record of Intent）。一旦创建�
 
 ### 描述 Kubernetes 对象
 
+创建 Kubernetes 对象时，必须提供对象的 `spec`，用来描述该对象的期望状态， 以及关于对象的一些基本信息（例如名称）。
+
 ### 必须字段
+
 
 
