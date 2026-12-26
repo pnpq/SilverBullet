@@ -9,6 +9,6 @@
 
 # 不可变发行版
 
-Talos Linux
-Fedora CoreOS
-Bottlerocket
+[[Talos Linux]]
+[[Fedora CoreOS]]
+[[Bottlerocket]]
