@@ -63,7 +63,7 @@ Prometheus · Grafana · Loki · OpenTelemetry · Jaeger · SkyWalking · ELK ·
 # 09\. Databases & Storage
 数据库与存储
 
-PostgreSQL · MySQL · MariaDB · Redis · MongoDB · MinIO · Ceph · Longhorn · ZFS
+[[PostgreSQL]] · [[MySQL]] · MariaDB · [[Redis]] · MongoDB · MinIO · Ceph · Longhorn · ZFS
 
 ---
 
